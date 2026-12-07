@@ -6,11 +6,11 @@
 
 appimageTools.wrapType2 rec {
   pname = "responsively-app";
-  version = "1.18.0"; #:version:#
+  version = "2.0.0"; #:version:#
 
   src = fetchurl {
     url = "https://github.com/responsively-org/responsively-app-releases/releases/download/v${version}/ResponsivelyApp-${version}.AppImage";
-    sha256 = "19rvh9if5xxzhr50bzfvhia53s9cjqfynzjaq3lssyr6s2vsa48p"; #:hash:#
+    sha256 = "0vqmdpzygxrcc75wfxqi730ckmzkc3kbj7zfj1f7jbw9lfcr9ab9"; #:hash:#
   };
 
   appimageContents = appimageTools.extract {
