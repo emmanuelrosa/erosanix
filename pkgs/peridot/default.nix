@@ -10,11 +10,11 @@
 , jre_minimal
 }: stdenv.mkDerivation (finalAttrs: {
   pname = "peridot";
-  version = "1.6.0"; #:version:#
+  version = "1.7.0"; #:version:#
 
   src = fetchurl {
     url = "https://github.com/nogringo/peridot/releases/download/v${finalAttrs.version}/peridot-${finalAttrs.version}-linux-x64.deb";
-    sha256 = "0pja9zxw54rvhpbqrmbx7pr6k227a0nn9201mdd296s4icc3ddwn"; #:hash:#
+    sha256 = "04q5cs4b9vxr3a0xsx2zfk3vhs358dzsij2k11ypbdia3arj06hz"; #:hash:#
   };
 
   unpackPhase = ''
