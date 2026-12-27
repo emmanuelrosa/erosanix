@@ -12,7 +12,7 @@ mkWindowsAppNoCC rec {
   inherit wine wineArch;
 
   pname = "foobar2000-${wineArch}";
-  version = "2.26.4"; #:version:
+  version = "2.26.5"; #:version:
   dontUnpack = true;
   nativeBuildInputs = [ copyDesktopItems copyDesktopIcons ];
   fileMapDuringAppInstall = true;
@@ -20,12 +20,12 @@ mkWindowsAppNoCC rec {
   src = {
     win32 = fetchurl {
       url = "https://www.foobar2000.org/downloads/foobar2000_v${version}.exe";
-      sha256 = "0nybbh96y7nwq7bn9226j5nd1bj67zqc21gbcvbarisrg04mhg9c"; #:hash32:
+      sha256 = "0dm2nzqb3b8vdm5r2wmj3d0x6cnb3w46b9mbz1v51hxgismpj1ai"; #:hash32:
     };
 
     win64 = fetchurl {
       url = "https://www.foobar2000.org/downloads/foobar2000-x64_v${version}.exe";
-      sha256 = "04hdffwagvxiapmcic4lhfz74h463hsjai52wc494xaa2bv4fws5"; #:hash64:
+      sha256 = "0zbxppram6mkm15k604ca7gxjqi49hqlrlcnafg69ibxk5sqva4n"; #:hash64:
     };
   }."${wineArch}";
 
