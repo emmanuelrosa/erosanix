@@ -424,6 +424,11 @@
         tiny_audio_player = callPackage ./pkgs/tiny_audio_player { };
         peridot = callPackage ./pkgs/peridot { };
         sendtome = callPackage ./pkgs/sendtome { };
+
+        system-shock2 = callPackage ./pkgs/system-shock2/default.nix {
+          inherit (lib) mkWindowsAppNoCC makeDesktopIcon copyDesktopIcons;
+          wine = pkgs.wine64Packages.base; 
+        };
     } // (builtins.mapAttrs (name: pkg: callPackage pkg { }) (import ./cross-platform-pkgs.nix));
 
     packages.aarch64-linux = let
